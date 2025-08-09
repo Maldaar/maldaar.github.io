@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>ZANA • Shop</title>
+  <meta name="description" content="ZANA — simple, modern clothes, shoes, and jewelry at fair prices. Fast replies, easy returns, and secure checkout." />
+  <meta name="color-scheme" content="light dark" />
+  <!-- Social share (you can change the image later) -->
+  <meta property="og:title" content="ZANA • Shop" />
+  <meta property="og:description" content="Clothes, shoes, and jewelry — curated by ZANA." />
+  <meta property="og:type" content="website" />
+  <meta property="og:image" content="https://images.unsplash.com/photo-1520975922284-6cdf174d5c49?q=80&w=1200&auto=format&fit=crop" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <style>
+    :root {
+      --bg:#0b0c10; --card:#121318; --text:#e8e8ea; --muted:#b5b5bd; --brand:#7aa2ff; --accent:#b8ffdf; --ring:#3a7bff66; --maxw:1100px;
+    }
+    @media (prefers-color-scheme: light) { :root{ --bg:#ffffff; --card:#f6f7fb; --text:#0f1021; --muted:#555b6d; --brand:#355cff; --accent:#21c08b; --ring:#355cff33 } .shadow{ box-shadow:0 8px 30px rgba(0,0,0,.08) } }
+    *{box-sizing:border-box}
+    body{margin:0; font-family: ui-sans-serif, system-ui, -apple-system, "Segoe UI", Inter, Roboto, Arial; background:var(--bg); color:var(--text); line-height:1.6}
+    a{color:inherit; text-decoration:none}
+    img{max-width:100%; display:block}
+    .container{max-width:var(--maxw); margin:0 auto; padding:0 20px}
+    header{position:sticky; top:0; z-index:50; backdrop-filter:blur(8px); background: color-mix(in oklab, var(--bg) 85%, transparent); border-bottom:1px solid color-mix(in oklab, var(--text) 12%, transparent)}
+    .nav{display:flex; align-items:center; justify-content:space-between; height:64px}
+    .logo{font-weight:800; letter-spacing:.5px}
+    .menu{display:flex; gap:18px}
+    .menu a{padding:8px 10px; border-radius:10px; color:var(--muted)}
+    .menu a:hover,.menu a:focus{outline:none; color:var(--text); background: color-mix(in oklab, var(--brand) 14%, transparent)}
+    .btn{display:inline-flex; align-items:center; gap:8px; padding:10px 14px; border-radius:12px; background:var(--brand); color:white; font-weight:600; border:1px solid transparent}
+    .btn:hover{filter:brightness(1.03)}
+    .btn.ghost{background:transparent; color:var(--text); border-color: color-mix(in oklab, var(--text) 20%, transparent)}
+    .btn.ghost:hover{background: color-mix(in oklab, var(--text) 8%, transparent)}
+    section{padding:72px 0}
+    .hero{padding:96px 0 72px}
+    .hero-grid{display:grid; grid-template-columns:1.2fr .8fr; gap:32px; align-items:center}
+    .pill{display:inline-flex; align-items:center; gap:8px; padding:6px 10px; border-radius:999px; background: color-mix(in oklab, var(--brand) 16%, transparent); border:1px solid color-mix(in oklab, var(--brand) 40%, transparent)}
+    h1{font-size: clamp(2rem, 5vw, 3.2rem); line-height:1.15; margin:10px 0 16px}
+    p.lead{color:var(--muted); font-size: clamp(1rem, 2.2vw, 1.15rem)}
+    .card{background:var(--card); border:1px solid color-mix(in oklab, var(--text) 10%, transparent); border-radius:16px; padding:20px}
+    .grid{display:grid; gap:16px}
+    .grid.cols-3{grid-template-columns:repeat(3,1fr)}
+    .contact{display:grid; grid-template-columns:1fr 1fr; gap:24px}
+    .proj{display:flex; flex-direction:column; gap:10px}
+    .proj h3{margin:4px 0}
+    .tags{display:flex; flex-wrap:wrap; gap:8px; color:var(--muted)}
+    .tag{font-size:.85rem; padding:4px 8px; border-radius:999px; background: color-mix(in oklab, var(--text) 10%, transparent)}
+    footer{padding:40px 0; color:var(--muted); border-top:1px solid color-mix(in oklab, var(--text) 15%, transparent)}
+    @media (max-width:900px){ .hero-grid,.contact{grid-template-columns:1fr} .grid.cols-3{grid-template-columns:1fr 1fr}}
+    @media (max-width:640px){ .menu{display:none} .grid.cols-3{grid-template-columns:1fr}}
+  </style>
+</head>
+<body>
+  <header>
+    <div class="container nav">
+      <div class="logo">ZANA</div>
+      <nav class="menu" aria-label="primary">
+        <a href="#shop">Shop</a>
+        <a href="#about">About</a>
+        <a href="#contact">Contact</a>
+        <a class="btn ghost" href="#shop">View Products</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container hero-grid">
+        <div>
+          <span class="pill">🛍️ New arrivals this week</span>
+          <h1>Clothes, shoes, and jewelry — curated by ZANA.</h1>
+          <p class="lead">Modern basics and everyday style. USD prices, fast replies, easy returns.</p>
+          <div style="display:flex; gap:12px; margin-top:18px">
+            <a class="btn" href="#shop">Shop Now</a>
+            <a class="btn ghost" href="#about">About ZANA</a>
+          </div>
+        </div>
+        <div class="card shadow">
+          <h2 style="margin:0 0 10px">Fast facts</h2>
+          <ul style="margin:0; padding-left:20px; color:var(--muted)">
+            <li>Currency: USD</li>
+            <li>Questions? Email <a href="mailto:ad20msal@uwcad.it">ad20msal@uwcad.it</a></li>
+            <li>Returns: 14 days (conditions apply)</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section id="shop">
+      <div class="container">
+        <h2>Shop</h2>
+        <div class="grid cols-3" style="margin-top:16px">
+          <!-- CLOTHES -->
+          <article class="card proj">
+            <img alt="Classic Tee in soft cotton" src="https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?q=80&w=1200&auto=format&fit=crop" style="border-radius:12px; aspect-ratio:1/1; object-fit:cover;" />
+            <h3>Classic Tee</h3>
+            <p class="muted">Soft cotton, relaxed fit. S–XL.</p>
+            <div class="tags"><span class="tag">$24.00 USD</span><span class="tag">S</span><span class="tag">M</span><span class="tag">L</span><span class="tag">XL</span></div>
+            <div style="display:flex; justify-content:space-between; align-items:center; margin-top:6px">
+              <strong>$24.00</strong>
+              <a class="btn" href="#" aria-label="Buy Classic Tee">Buy now</a>
+            </div>
+          </article>
+
+          <article class="card proj">
+            <img alt="Light summer dress" src="https://images.unsplash.com/photo-1503342217505-b0a15ec3261c?q=80&w=1200&auto=format&fit=crop" style="border-radius:12px; aspect-ratio:1/1; object-fit:cover;" />
+            <h3>Summer Dress</h3>
+            <p class="muted">Light and airy. Sizes XS–L.</p>
+            <div class="tags"><span class="tag">$39.00 USD</span><span class="tag">XS</span><span class="tag">S</span><span class="tag">M</span><span class="tag">L</span></div>
+            <div style="display:flex; justify-content:space-between; align-items:center; margin-top:6px">
+              <strong>$39.00</strong>
+              <a class="btn" href="#" aria-label="Buy Summer Dress">Buy now</a>
+            </div>
+          </article>
+
+          <!-- SHOES -->
+          <article class="card proj">
+            <img alt="Lightweight everyday sneakers" src="https://images.unsplash.com/photo-1542291026-7eec264c27ff?q=80&w=1200&auto=format&fit=crop" style="border-radius:12px; aspect-ratio:1/1; object-fit:cover;" />
+            <h3>Everyday Sneakers</h3>
+            <p class="muted">Breathable and comfy. EU 36–40.</p>
+            <div class="tags"><span class="tag">$59.00 USD</span><span class="tag">36</span><span class="tag">37</span><span class="tag">38</span><span class="tag">39</span><span class="tag">40</span></div>
+            <div style="display:flex; justify-content:space-between; align-items:center; margin-top:6px">
+              <strong>$59.00</strong>
+              <a class="btn" href="#" aria-label="Buy Everyday Sneakers">Buy now</a>
+            </div>
+          </article>
+
+          <!-- JEWELRY -->
+          <article class="card proj">
+            <img alt="Minimalist pendant necklace" src="https://images.unsplash.com/photo-1515562141207-7a88fb7ce338?q=80&w=1200&auto=format&fit=crop" style="border-radius:12px; aspect-ratio:1/1; object-fit:cover;" />
+            <h3>Minimalist Pendant</h3>
+            <p class="muted">Hypoallergenic stainless steel. Silver/Gold.</p>
+            <div class="tags"><span class="tag">$29.00 USD</span><span class="tag">Silver</span><span class="tag">Gold</span></div>
+            <div style="display:flex; justify-content:space-between; align-items:center; margin-top:6px">
+              <strong>$29.00</strong>
+              <a class="btn" href="#" aria-label="Buy Minimalist Pendant">Buy now</a>
+            </div>
+          </article>
+
+          <article class="card proj">
+            <img alt="Elegant silver bracelet" src="https://images.unsplash.com/photo-1611599530778-9a3d3bb0eecb?q=80&w=1200&auto=format&fit=crop" style="border-radius:12px; aspect-ratio:1/1; object-fit:cover;" />
+            <h3>Silver Bracelet</h3>
+            <p class="muted">Clean, elegant, everyday wear.</p>
+            <div class="tags"><span class="tag">$45.00 USD</span></div>
+            <div style="display:flex; justify-content:space-between; align-items:center; margin-top:6px">
+              <strong>$45.00</strong>
+              <a class="btn" href="#" aria-label="Buy Silver Bracelet">Buy now</a>
+            </div>
+          </article>
+
+          <article class="card proj">
+            <img alt="Soft hoodie in neutral color" src="https://images.unsplash.com/photo-1520975922284-6cdf174d5c49?q=80&w=1200&auto=format&fit=crop" style="border-radius:12px; aspect-ratio:1/1; object-fit:cover;" />
+            <h3>Cozy Hoodie</h3>
+            <p class="muted">Soft fleece, neutral tones. S–XL.</p>
+            <div class="tags"><span class="tag">$49.00 USD</span><span class="tag">S</span><span class="tag">M</span><span class="tag">L</span><span class="tag">XL</span></div>
+            <div style="display:flex; justify-content:space-between; align-items:center; margin-top:6px">
+              <strong>$49.00</strong>
+              <a class="btn" href="#" aria-label="Buy Cozy Hoodie">Buy now</a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="about">
+      <div class="container">
+        <h2>About</h2>
+        <p class="lead">ZANA brings together simple, modern pieces you can wear every day. We keep the catalog small so it’s easy to choose, and we answer emails quickly.
+        </p>
+      </div>
+    </section>
+
+    <section id="contact">
+      <div class="container">
+        <h2>Contact</h2>
+        <div class="contact" style="margin-top:12px">
+          <form class="card" onsubmit="sendEmail(event)">
+            <div>
+              <label for="name">Name</label>
+              <input id="name" name="name" placeholder="Your name" required />
+            </div>
+            <div>
+              <label for="email">Email</label>
+              <input id="email" name="email" type="email" placeholder="name@example.com" required />
+            </div>
+            <div>
+              <label for="msg">Message</label>
+              <textarea id="msg" name="message" rows="5" placeholder="Ask about sizing, shipping, or returns…" required></textarea>
+            </div>
+            <div style="display:flex; gap:10px">
+              <button class="btn" type="submit">Send</button>
+              <a class="btn ghost" href="mailto:ad20msal@uwcad.it">Email us directly</a>
+            </div>
+          </form>
+
+          <aside class="card">
+            <h3 style="margin-top:0">Get in touch</h3>
+            <ul style="list-style:none; padding:0; margin:0; display:grid; gap:8px; color:var(--muted)">
+              <li>📧 ad20msal@uwcad.it</li>
+            </ul>
+          </aside>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container">© <span id="year"></span> ZANA • All rights reserved.</div>
+  </footer>
+
+  <script>
+    // Smooth scroll for anchor links
+    document.addEventListener('click', (e) => {
+      const a = e.target.closest('a[href^="#"]');
+      if (!a) return;
+      const id = a.getAttribute('href');
+      const el = document.querySelector(id);
+      if (el) { e.preventDefault(); el.scrollIntoView({ behavior:'smooth', block:'start' }); }
+    });
+
+    // Simple contact form -> mailto fallback
+    function sendEmail(ev){
+      ev.preventDefault();
+      const name = document.getElementById('name').value.trim();
+      const email = document.getElementById('email').value.trim();
+      const msg = document.getElementById('msg').value.trim();
+      const subject = encodeURIComponent("ZANA Shop Inquiry from " + name);
+      const body = encodeURIComponent(`Name: ${name}
+Email: ${email}
+
+${msg}`);
+      window.location.href = `mailto:ad20msal@uwcad.it?subject=${subject}&body=${body}`;
+    }
+
+    // Year in footer
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
